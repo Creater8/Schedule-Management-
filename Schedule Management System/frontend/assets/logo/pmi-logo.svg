@@ -1,0 +1,37 @@
+<svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+    <!-- PMI Logo -->
+    <defs>
+        <linearGradient id="pmiGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#0066cc;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#0052a3;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    
+    <!-- Background Circle -->
+    <circle cx="100" cy="60" r="55" fill="url(#pmiGradient)" opacity="0.1"/>
+    
+    <!-- Letter P -->
+    <g transform="translate(25, 25)">
+        <rect x="0" y="0" width="8" height="50" fill="#0066cc"/>
+        <path d="M 8 0 Q 28 0 28 15 Q 28 25 8 25 Z" fill="none" stroke="#0066cc" stroke-width="8"/>
+    </g>
+    
+    <!-- Letter M -->
+    <g transform="translate(65, 25)">
+        <rect x="0" y="0" width="8" height="50" fill="#0066cc"/>
+        <polygon points="8,0 20,20 32,0 40,0 40,50 32,50 32,15 20,30 8,15 8,50 0,50" fill="#0066cc"/>
+    </g>
+    
+    <!-- Letter I -->
+    <g transform="translate(120, 25)">
+        <rect x="5" y="0" width="8" height="50" fill="#0066cc"/>
+    </g>
+    
+    <!-- Text below -->
+    <text x="100" y="95" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#0066cc">
+        PMI
+    </text>
+    <text x="100" y="110" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#666">
+        Professional Management
+    </text>
+</svg>

@@ -1,0 +1,205 @@
+/* Responsive design styles */
+
+/* Extra small devices (phones, less than 576px) */
+@media (max-width: 575.98px) {
+    .container-fluid {
+        padding: 0.5rem;
+    }
+
+    main {
+        padding: 1rem 0;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    .navbar-brand {
+        font-size: 1.1rem;
+    }
+
+    .card {
+        margin-bottom: 1rem;
+    }
+
+    .table {
+        font-size: 0.85rem;
+    }
+
+    .btn {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.85rem;
+    }
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .sidebar {
+        display: none;
+    }
+
+    .col-md-9,
+    .col-md-3 {
+        flex: 0 0 100%;
+    }
+
+    .table-responsive {
+        overflow-x: auto;
+    }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .col-md-9 {
+        flex: 0 0 75%;
+        max-width: 75%;
+    }
+
+    .col-md-3 {
+        flex: 0 0 25%;
+        max-width: 25%;
+    }
+
+    .sidebar {
+        display: block !important;
+    }
+
+    .navbar-collapse {
+        flex-grow: 0;
+    }
+
+    .table {
+        font-size: 0.9rem;
+    }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+    .col-lg-10 {
+        flex: 0 0 83.33333333%;
+        max-width: 83.33333333%;
+    }
+
+    .col-lg-2 {
+        flex: 0 0 16.66666667%;
+        max-width: 16.66666667%;
+    }
+
+    .sidebar {
+        display: block !important;
+        position: sticky;
+        top: 0;
+    }
+}
+
+/* Extra large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+    .container-fluid {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    main {
+        padding: 2rem 0;
+    }
+}
+
+/* Orientation: Landscape */
+@media (orientation: landscape) and (max-height: 600px) {
+    .navbar {
+        padding-top: 0.25rem;
+        padding-bottom: 0.25rem;
+    }
+
+    .sidebar {
+        max-height: calc(100vh - 56px);
+        overflow-y: auto;
+    }
+}
+
+/* Print styles */
+@media print {
+    .navbar,
+    .sidebar,
+    .footer,
+    .btn,
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        display: none;
+    }
+
+    main {
+        width: 100%;
+    }
+
+    body {
+        background-color: white;
+    }
+
+    .card {
+        page-break-inside: avoid;
+    }
+
+    table {
+        width: 100%;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #1a1a1a;
+        color: #e0e0e0;
+    }
+
+    .card {
+        background-color: #2d2d2d;
+        color: #e0e0e0;
+    }
+
+    .table {
+        background-color: #2d2d2d;
+        color: #e0e0e0;
+    }
+
+    .form-control,
+    .form-select {
+        background-color: #3d3d3d;
+        color: #e0e0e0;
+        border-color: #555;
+    }
+
+    .sidebar {
+        background-color: #2d2d2d;
+        border-right: 1px solid #555;
+    }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: more) {
+    body {
+        border: 1px solid;
+    }
+
+    .btn {
+        border-width: 2px;
+    }
+
+    .card {
+        border-width: 2px;
+    }
+
+    .table {
+        border-width: 2px;
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

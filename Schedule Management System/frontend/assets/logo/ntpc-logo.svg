@@ -1,0 +1,44 @@
+<svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+    <!-- NTPC Logo -->
+    <defs>
+        <linearGradient id="ntpcGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#0066cc;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#0052a3;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    
+    <!-- Background Circle -->
+    <circle cx="100" cy="60" r="55" fill="url(#ntpcGradient)" opacity="0.1"/>
+    
+    <!-- Main Letter N -->
+    <g transform="translate(30, 25)">
+        <!-- N -->
+        <rect x="0" y="0" width="8" height="50" fill="#0066cc"/>
+        <polygon points="8,0 45,50 45,0 53,0 53,50 8,50" fill="#0066cc"/>
+    </g>
+    
+    <!-- Letter T -->
+    <g transform="translate(60, 25)">
+        <rect x="5" y="0" width="20" height="8" fill="#0066cc"/>
+        <rect x="12" y="8" width="6" height="42" fill="#0066cc"/>
+    </g>
+    
+    <!-- Letter P -->
+    <g transform="translate(100, 25)">
+        <rect x="0" y="0" width="8" height="50" fill="#0066cc"/>
+        <path d="M 8 0 Q 28 0 28 15 Q 28 25 8 25 Z" fill="none" stroke="#0066cc" stroke-width="8"/>
+    </g>
+    
+    <!-- Letter C -->
+    <g transform="translate(140, 25)">
+        <path d="M 30 0 Q 0 0 0 25 Q 0 50 30 50" fill="none" stroke="#0066cc" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    
+    <!-- Text below -->
+    <text x="100" y="95" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#0066cc">
+        NTPC LIMITED
+    </text>
+    <text x="100" y="110" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#666">
+        Power for India
+    </text>
+</svg>
